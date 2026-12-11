@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Mallette
+Comment=Offline developer toolbox
+Comment[zh_CN]=离线开发者工具箱
+Exec=mallette
+Icon=mallette
+Terminal=false
+Categories=Development;Utility;
+StartupWMClass=Mallette

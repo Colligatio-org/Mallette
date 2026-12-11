@@ -2,15 +2,13 @@
 name = "mallette"
 version = "1.0.0-rc2"
 edition = "2021"
+description = "Offline developer toolbox (Linux port)"
 license = "GPL-3.0-or-later"
-description = "Native, instant-start offline developer toolbox for Windows"
 
 [dependencies]
-winapi = { version = "0.3", features = [
-    "winuser", "libloaderapi", "winbase", "minwindef", "windef", "wingdi", 
-    "commdlg", "commctrl", "objidlbase", "unknwnbase", "timezoneapi"
-] }
+eframe = { version = "0.29", default-features = false, features = ["glow", "x11", "wayland", "default_fonts"] }
 regex = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
 
 [profile.release]
 opt-level = "z"
